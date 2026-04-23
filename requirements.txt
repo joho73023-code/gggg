@@ -1,0 +1,7 @@
+celery>=5.3
+redis>=5.0
+requests>=2.31
+aiohttp>=3.9
+pyOpenSSL>=24.0
+urllib3>=2.2
+beautifulsoup4>=4.12
